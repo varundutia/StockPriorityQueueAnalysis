@@ -1,5 +1,3 @@
-package src;
-
 import stockanalysis.experiment.ExperimentRunner;
 import stockanalysis.model.Stock;
 import stockanalysis.util.CSVReader;
