@@ -1,4 +1,4 @@
-package stockanalysis.PriorityQueue;
+package stockanalysis.priorityqueue;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,7 +1,7 @@
-package heap;
+package stockanalysis.analyzer;
 
-import model.Stock;
-import adt.UnsortedPriorityQueue;
+import stockanalysis.model.Stock;
+import stockanalysis.priorityqueue.*;
 
 import java.util.*;
 

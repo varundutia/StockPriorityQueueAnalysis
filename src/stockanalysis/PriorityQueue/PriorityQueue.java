@@ -1,4 +1,4 @@
-package stockanalysis.PriorityQueue;
+package stockanalysis.priorityqueue;
 
 public interface PriorityQueue<K, V> {
 
