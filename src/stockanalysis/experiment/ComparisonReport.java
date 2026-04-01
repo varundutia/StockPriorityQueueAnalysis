@@ -1,4 +1,4 @@
-package experiment;
+package stockanalysis.experiment;
 
 public class ComparisonReport {
 

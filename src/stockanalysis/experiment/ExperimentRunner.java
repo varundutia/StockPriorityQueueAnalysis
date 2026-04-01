@@ -1,9 +1,11 @@
-package experiment;
+package stockanalysis.experiment;
 
-import model.Stock;
-import heap.*;
-
+import stockanalysis.analyzer.HeapStockAnalyzer;
+import stockanalysis.analyzer.SortedStockAnalyzer;
+import stockanalysis.analyzer.UnsortedStockAnalyzer;
+import stockanalysis.model.Stock;
 import java.util.List;
+
 
 public class ExperimentRunner {
 

@@ -1,4 +1,4 @@
-package stockanalysis.PriorityQueue;
+package stockanalysis.priorityqueue;
 
 public interface Entry<K, V> {
     K getKey();
