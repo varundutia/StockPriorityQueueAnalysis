@@ -12,35 +12,37 @@ import java.util.List;
  *
  * <p>This class benchmarks the execution time of three approaches:
  * heap-based, sorted, and unsorted priority queues. It measures the
- * total time required to insert stock data and retrieve the top k elements.</p>
+ * total time required to process stock data and retrieve the top k elements.</p>
  *
  * <p>Execution time is measured using {@code System.nanoTime()}, which provides
  * high-resolution timing suitable for performance evaluation.</p>
  *
- * This class is part of the experiment layer of the system.
+ * <p>Rather than printing results directly, this class returns an
+ * {@link ExperimentResult} object so that results can be reused for
+ * reporting, comparison, and graphical analysis.</p>
  */
 public class ExperimentRunner {
 
     /**
      * Runs performance comparisons on the provided stock dataset.
      *
-     * <p>The method performs the following steps for each implementation:
+     * <p>The method performs the following steps for each implementation:</p>
      * <ul>
      *     <li>Insert all stock records into the priority queue</li>
      *     <li>Extract the top k performing stocks</li>
      *     <li>Measure total execution time</li>
      * </ul>
      *
-     * The results are then passed to the {@link ComparisonReport} class
-     * for output and analysis.
-     *
      * @param stocks the list of stock records to analyse
+     * @return an {@link ExperimentResult} containing execution times
+     *         for all three implementations
      */
-    public static void run(List<Stock> stocks) {
+    public static ExperimentResult run(List<Stock> stocks) {
 
         int k = 10;
 
-        long start, end;
+        long start;
+        long end;
 
         // Heap-based priority queue experiment
         start = System.nanoTime();
@@ -60,7 +62,11 @@ public class ExperimentRunner {
         end = System.nanoTime();
         long unsortedTime = end - start;
 
-        // Print comparison results
-        ComparisonReport.print(heapTime, sortedTime, unsortedTime);
+        return new ExperimentResult(
+                stocks.size(),
+                heapTime,
+                sortedTime,
+                unsortedTime
+        );
     }
 }
